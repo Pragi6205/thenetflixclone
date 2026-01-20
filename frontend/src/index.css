@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+/* Netflix Theme Colors */
+:root {
+    --netflix-black: #141414;
+    --netflix-dark: #0f0f0f;
+    --netflix-red: #E50914;
+    --netflix-red-hover: #f40612;
+    --netflix-gray: #221f1f;
+    --netflix-text: #ffffff;
+}
+
+/* Global Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--netflix-black);
+    color: var(--netflix-text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Text Stroke Style */
+.text-stroke-white {
+    -webkit-text-stroke: 2px white;
+    color: black;
+}
+
+/* Hide Scrollbar */
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Netflix Card Hover Effects */
+.netflix-card {
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    transform: scale(1);
+}
+
+.netflix-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.8);
+    z-index: 10;
+}
+
+/* Netflix Button Styles */
+.netflix-btn {
+    background-color: var(--netflix-red);
+    color: var(--netflix-text);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.netflix-btn:hover {
+    background-color: var(--netflix-red-hover);
+    opacity: 0.9;
+}
+
+.netflix-btn-secondary {
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: var(--netflix-text);
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.netflix-btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Smooth Fade-in Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Smooth Scroll Behavior */
+html {
+    scroll-behavior: smooth;
+}
